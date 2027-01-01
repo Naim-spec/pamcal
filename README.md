@@ -111,8 +111,8 @@ tests/            toy network, so the suite runs without the study data
 
 ## Credits and licence
 
-Course project by [add the names of the five authors]. Published with their
-agreement. The alternating scheme, the code and the experiments are ours; the
+Course project by Naïm Moukawane, Donnatella Monardes Choque, Antonia Moya Vergara, Ana Pavlovic López, Ana Rodelo Gaitán. 
+Published with their agreement. The alternating scheme, the code and the experiments are ours; the
 PAM formulation is from Alter et al. (2021) and the benchmark is
 PAMparametrizer (van den Bogaard et al., 2026).
 
