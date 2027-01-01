@@ -1,5 +1,7 @@
 # pamcal — calibrating protein allocation models by global optimisation
 
+[![tests](https://github.com/Naim-spec/pamcal/actions/workflows/ci.yml/badge.svg)](https://github.com/Naim-spec/pamcal/actions/workflows/ci.yml)
+
 Protein allocation models (PAMs) extend flux balance analysis with a proteome
 budget, which lets them reproduce phenomena such as acetate overflow in
 *Escherichia coli*. Their parameters — the turnover numbers and the size of the
